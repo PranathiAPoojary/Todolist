@@ -1,0 +1,35 @@
+.done {
+  text-decoration: line-through;
+  opacity: 0.6;
+}
+
+.done-card {
+  opacity: 0.85;
+}
+
+.status-buttons {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 15px;
+}
+
+.status-buttons button {
+  flex: 1;
+  margin: 0 6px;
+  padding: 10px;
+  border-radius: 20px;
+  border: none;
+  background: #f3f3f3;
+  font-weight: bold;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.status-buttons button:hover {
+  transform: scale(1.05);
+}
+
+.status-buttons .active {
+  background: linear-gradient(to right, #ff7eb3, #8b5cf6);
+  color: white;
+}
